@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1781449120 source:f:\graphics project\water-distribution\project.cpp
+	<windows.h>
+	<gl/gl.h>
+	<math.h>
+	<stdio.h>
+	<string.h>
+
+1266076214 d:\codeblocks-ep\sdk\winbgim\include\graphics.h
+	<windows.h>
+	<limits.h>
+	<sstream>
+
